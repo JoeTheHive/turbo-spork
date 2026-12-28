@@ -46,10 +46,7 @@
                   "section": "AlphaUnits"
                 },
                 {
-                  "section": "OmegaUnits",
-                  "optional": {
-                    "key": "Option"
-                  }
+                  "section": "OmegaUnits"
                 }
               ],
               "isSymmetricalForOpponents": true
