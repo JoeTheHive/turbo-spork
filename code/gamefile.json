@@ -1,1 +1,116 @@
-
+{
+  "name": "Galactic Conquest",
+  "deckBuilding": {
+    "mainFilters": [
+      "type",
+      "cost",
+      "color"
+    ],
+    "formats": [
+      {
+        "title": "Standard format",
+        "gameplay": "Standard",
+        "deckRuleset": "Standard"
+      }
+    ],
+    "deckRulesets": {
+      "Standard": {
+        "general": {
+          "min": 40,
+          "maxPerCard": 4,
+          "max": 40
+        }
+      }
+    }
+  },
+  "gameplay": {
+    "Standard": {
+      "mulligan": {
+        "startingHandSize": 6
+      },
+      "newTurn": {
+        "drawPerTurn": 2,
+        "drawOnStart": false,
+        "sharedTurn": false,
+        "turnOrder": "default"
+      },
+      "countersStartingValues": [],
+      "sections": {
+        "layout": {
+          "direction": "column",
+          "content": [
+            {
+              "direction": "row",
+              "content": [
+                {
+                  "section": "AlphaUnits"
+                },
+                {
+                  "section": "OmegaUnits",
+                  "optional": {
+                    "key": "Option"
+                  }
+                }
+              ],
+              "isSymmetricalForOpponents": true
+            },
+            {
+              "direction": "row",
+              "content": [
+                {
+                  "section": "AlphaSkills"
+                },
+                {
+                  "section": "GlobalSkills"
+                },
+                {
+                  "section": "OmegaSkills"
+                }
+              ],
+              "isSymmetricalForOpponents": true
+            }
+          ]
+        },
+        "sectionsDict": {
+          "AlphaUnits": {
+            "isHidden": "no",
+            "height": 20,
+            "alignment": "CENTER"
+          },
+          "OmegaUnits": {
+            "isHidden": "no",
+            "height": 20,
+            "alignment": "CENTER"
+          },
+          "AlphaSkills": {
+            "isHidden": "no",
+            "height": 15,
+            "alignment": "CENTER"
+          },
+          "GlobalSkills": {
+            "isHidden": "no",
+            "height": 15,
+            "alignment": "CENTER"
+          },
+          "OmegaSkills": {
+            "isHidden": "no",
+            "height": 15,
+            "alignment": "CENTER"
+          }
+        }
+      },
+      "beforeGameStart": {
+        "boardCardSelection": [],
+        "initialBoardSetup": {
+          "0": [],
+          "1": []
+        }
+      }
+    }
+  },
+  "cards": {
+    "dataUrl": "https://raw.githubusercontent.com/JoeTheHive/turbo-spork/refs/heads/main/code/cards.json",
+    "cardBackColor": "#000000",
+    "cardBack": "https://github.com/JoeTheHive/turbo-spork/blob/main/cardback.png?raw=true"
+  }
+}
